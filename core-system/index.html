@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>CORE System | Login</title>
+
+<link rel="stylesheet" href="assets/css/styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="auth-body">
+    <canvas id="particles"></canvas>
+
+<div class="auth-container">
+
+    <!-- LEFT PANEL -->
+    <div class="auth-left">
+        <div class="brand-block">
+            <div class="logo-badge">
+    <img src="assets/images/logo.png" alt="CORE Logo" class="logo">
+</div> 
+            
+            <div class="brand-text">
+                <h2 class="company-name">Aventri Engineering Services</h2>
+                <p class="system-name"><i>CORE System</i></p>
+            </div>
+        </div>
+
+        <div class="auth-hero">
+            <h1>Design & <br>Engineering</h1>
+            <p class="subtitle">Engineering a better avenue, together.</p>
+        </div>
+
+        <p class="copyright">© 2026 Aventri Engineering Services</p>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="auth-right">
+        <div class="login-box glass">
+            <h2>Sign In</h2>
+            <p class="muted">Enter your credentials to continue</p>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="role">Role</label>
+                    <select id="role" required>
+                        <option value="" disabled selected>Select Role</option>
+                        <option value="admin">Administrator</option>
+                        <option value="manager">Project Manager</option>
+                        <option value="engineer">Site Engineer</option>
+                        <option value="finance">Finance Officer</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Enter username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+
+                <p id="loginError" class="error-text"></p>
+
+                <button type="submit" class="btn-primary">Enter Dashboard</button>
+
+            </form>
+        </div>
+    </div>
+
+</div>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
